@@ -1,0 +1,30 @@
+<nav class="navbar has-shadow is-white" role="navigation" aria-label="main navigation">
+  <div class="navbar-brand">
+    <a class="navbar-item" href="/">
+      <span class="has-text-weight-bold">
+        (Whether) <span class="has-text-info">Weather</span>
+      </span>
+    </a>
+  </div>
+
+  <div class="navbar-menu">
+    <div class="navbar-start">
+
+      {% set navItems = collections.all | eleventyNavigation %}
+
+      {% for item in navItems %}
+        <a
+          class="navbar-item
+            {% if page.url == item.url
+               or (item.url != '/' and page.url.startsWith(item.url)) %}
+              is-active
+            {% endif %}"
+          href="{{ item.url }}"
+        >
+          {{ item.key }}
+        </a>
+      {% endfor %}
+
+    </div>
+  </div>
+</nav>

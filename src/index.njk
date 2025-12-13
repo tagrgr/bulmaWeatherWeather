@@ -1,0 +1,67 @@
+---
+layout: base.njk
+title: Home
+eleventyNavigation:
+  key: Home
+  order: 1
+  url: /
+---
+
+<section class="section">
+  <div class="columns is-vcentered">
+    <!-- Left side: City name and "Today" -->
+    <div class="column is-half">
+      <h1 class="title is-2 has-text-dark">Berlin</h1>
+      <h2 class="subtitle is-4">Today</h2>
+      <p class="content">
+        Hardcoded proof of concept for the Whether Weather web app.
+      </p>
+    </div>
+
+    <!-- Right side: Big weather icon -->
+    <div class="column is-half has-text-centered">
+      <div class="box">
+        <p class="title is-1">☁️</p>
+        <p class="subtitle is-5">Overcast</p>
+      </div>
+    </div>
+  </div>
+
+    <!-- Right Now section -->
+    <div class="columns">
+    <div class="column is-half is-offset-half">
+        <div class="box has-background-dark has-text-white">
+        <p class="heading has-text-white">Right Now</p>
+        <div class="columns">
+            <div class="column has-text-centered">
+            <p class="title is-3">11°C</p>
+            </div>
+            <div class="column has-text-centered">
+            <p class="title is-3">10 km/h</p>
+            </div>
+        </div>
+        </div>
+    </div>
+    </div>
+
+  <!-- Summary cards for today -->
+  <div class="columns">
+    <div class="column">
+      <div class="card has-background-dark has-text-white">
+        <div class="card-content">
+          <p class="heading">Max Temp</p>
+          <p class="title is-3">12°C</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="column">
+      <div class="card has-background-dark has-text-white">
+        <div class="card-content">
+          <p class="heading">Max Wind</p>
+          <p class="title is-3">18 km/h</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

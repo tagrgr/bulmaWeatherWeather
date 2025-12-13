@@ -1,0 +1,31 @@
+---
+layout: base.njk
+title: Dashboard
+eleventyNavigation:
+  key: Dashboard
+  order: 2
+  url: /dashboard/
+---
+
+<section class="section">
+  <h1 class="title has-text-dark">Dashboard</h1>
+
+  <h2 class="subtitle">Today</h2>
+
+  <div class="columns is-multiline">
+    {% for city in cities %}
+      <div class="column is-one-third">
+        <a href="/cities/{{ city.slug }}/" class="card has-background-black has-text-white">
+          <div class="card-content has-text-centered">
+            <p class="title is-4 has-text-dark">{{ city.name }}</p>
+            <p class="is-size-2">{{ city.today.icon }}</p>
+            <p class="has-text-dark">
+              {{ city.forecast[0].minC }}°C –
+              {{ city.forecast[0].maxC }}°C
+            </p>
+          </div>
+        </a>
+      </div>
+    {% endfor %}
+  </div>
+</section>

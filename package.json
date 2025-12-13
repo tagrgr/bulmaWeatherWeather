@@ -1,0 +1,27 @@
+{
+  "name": "bulmaweatherweather",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "eleventy",
+    "serve": "eleventy --serve",
+    "clean": "rm -rf _site"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tagrgr/bulmaWeatherWeather.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/tagrgr/bulmaWeatherWeather/issues"
+  },
+  "homepage": "https://github.com/tagrgr/bulmaWeatherWeather#readme",
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.2",
+    "@11ty/eleventy-navigation": "^1.0.5"
+  }
+}

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>{% if title %}{{ title }} – Whether Weather{% else %}Whether Weather{% endif %}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bulma CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.2/css/bulma.min.css">
+
+  <!-- Your custom CSS -->
+  <link rel="stylesheet" href="/css/site.css">
+</head>
+<body class="has-background-light">
+
+  {% include "partials/nav.njk" %}
+
+  <main class="section">
+    <div class="container">
+      {{ content | safe }}
+    </div>
+  </main>
+
+  {% include "partials/footer.njk" %}
+
+</body>
+</html>
